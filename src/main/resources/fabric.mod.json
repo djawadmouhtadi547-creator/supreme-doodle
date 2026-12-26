@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "tsomain",
+  "version": "0.1.0",
+  "name": "TSOMAIN MOD",
+  "description": "Cinematic trailer mod. Type /trailer",
+  "icon": "assets/tsomain/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.tsomain.Tsomain"] },
+  "mixins": ["tsomain.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "fabric-api": "*" }
+}
